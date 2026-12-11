@@ -1,0 +1,562 @@
+Welcome to the Polling Booth Allocator!
+Data files are loaded automatically if available.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Geographical Location ---
+Enter Location Name: Location 'A' added successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Geographical Location ---
+Enter Location Name: Location 'B' added successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Geographical Location ---
+Enter Location Name: Location 'C' added successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Geographical Location ---
+Enter Location Name: Location 'D' added successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Connection Between Locations ---
+Enter Source Location: Enter Destination Location: Enter Distance in km: Connection added: A <-> B (2.0 km).
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Connection Between Locations ---
+Enter Source Location: Enter Destination Location: Enter Distance in km: Connection added: B <-> C (3.0 km).
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Connection Between Locations ---
+Enter Source Location: Enter Destination Location: Enter Distance in km: Connection added: A <-> D (4.0 km).
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Polling Booth ---
+Enter Booth ID: Enter Booth Name: Enter Booth Location: Enter Maximum Capacity: Polling booth 'City School' (B1) added successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Add Polling Booth ---
+Enter Booth ID: Enter Booth Name: Enter Booth Location: Enter Maximum Capacity: Polling booth 'Community Hall' (B2) added successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Register New Voter ---
+Enter Voter ID: Enter Voter Name: Enter Voter Location: Voter 'Rahul' (V1) registered successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Register New Voter ---
+Enter Voter ID: Enter Voter Name: Enter Voter Location: Voter 'Priya' (V2) registered successfully.
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Registered Voters ---
+Voter ID     Name                 Location        Booth      Status         
+---------------------------------------------------------------------------
+V1           Rahul                A               -          Not Allocated  
+V2           Priya                D               -          Not Allocated  
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Polling Booths ---
+Booth ID   Name                      Location        Max      Allocated  Remaining 
+----------------------------------------------------------------------------------
+B1         City School               B               2        0          2         
+B2         Community Hall            C               1        0          1         
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Remaining Booth Capacity ---
+Booth ID   Name                      Location        Remaining Capacity
+----------------------------------------------------------------------
+B1         City School               B               2                 
+B2         Community Hall            C               1                 
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Allocate Voter to Nearest Available Booth ---
+Enter Voter ID to allocate: Voter 'Rahul' (V1) allocated to booth 'City School' (B1) at location 'B'. Shortest distance: 2.0 km. Remaining capacity: 1.
+
+Allocation Summary:
+  Voter         : Rahul (V1)
+  Voter Location: A
+  Booth         : City School (B1)
+  Booth Location: B
+  Distance      : 2.0 km
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Allocate Voter to Nearest Available Booth ---
+Enter Voter ID to allocate: Voter 'Priya' (V2) allocated to booth 'City School' (B1) at location 'B'. Shortest distance: 6.0 km. Remaining capacity: 0.
+
+Allocation Summary:
+  Voter         : Priya (V2)
+  Voter Location: D
+  Booth         : City School (B1)
+  Booth Location: B
+  Distance      : 6.0 km
+Data saved successfully.
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Shortest Distance to Selected Booth ---
+Enter Voter ID: Enter Booth ID: Shortest distance from 'D' to booth 'B2' (Community Hall, location 'C') is 9.0 km.
+  Voter Location: D
+  Booth ID      : B2
+  Distance      : 9.0 km
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Search Voter ---
+Enter Voter ID to search: 
+--- Voter Details ---
+  Voter ID      : V1
+  Name          : Rahul
+  Location      : A
+  Assigned Booth: B1
+  Status        : Allocated
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Voter Allocation Details ---
+Voter ID     Name                 Location        Assigned Booth  Status         
+--------------------------------------------------------------------------------
+V1           Rahul                A               B1              Allocated      
+V2           Priya                D               B1              Allocated      
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Geographical Graph (Adjacency List) ---
+  A -> B (2.0 km), D (4.0 km)
+  B -> A (2.0 km), C (3.0 km)
+  C -> B (3.0 km)
+  D -> A (4.0 km)
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): 
+--- Total Voters Assigned to Each Booth ---
+Booth ID   Name                      Location        Total Assigned 
+--------------------------------------------------------------------
+B1         City School               B               2              
+B2         Community Hall            C               0              
+
+============================================================
+          POLLING BOOTH ALLOCATOR SYSTEM
+============================================================
+1.  Register a new voter
+2.  Add a polling booth
+3.  Add geographical locations
+4.  Add connections between geographical locations with distances
+5.  Display all registered voters
+6.  Display all polling booths
+7.  Display remaining capacity of every booth
+8.  Allocate a voter to the nearest available polling booth
+9.  Display the shortest distance to the selected booth
+10. Update booth capacity after allocation
+11. Search for a voter using voter ID
+12. Display all voter allocation details
+13. Display the geographical graph
+14. Display the total voters assigned to each booth
+15. Exit the application
+============================================================
+Enter your choice (1-15): Data saved successfully.
+Exiting Polling Booth Allocator. Goodbye!
+
